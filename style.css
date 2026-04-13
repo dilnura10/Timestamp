@@ -1,0 +1,7 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: linear-gradient(135deg, #1e3c72, #2a5298); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+.ts { background: #fff; padding: 40px; border-radius: 20px; width: 350px; text-align: center; }
+.ts h1 { color: #1e3c72; margin-bottom: 20px; }
+.ts input { width: 100%; padding: 15px; border: 2px solid #ddd; border-radius: 10px; font-size: 18px; margin-bottom: 15px; }
+.ts button { width: 100%; padding: 15px; margin-bottom: 10px; background: #1e3c72; color: #fff; border: none; border-radius: 10px; font-size: 16px; cursor: pointer; }
+#result { font-size: 18px; margin-top: 15px; color: #1e3c72; }

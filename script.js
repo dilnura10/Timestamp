@@ -1,0 +1,2 @@
+function now() { document.getElementById('ts').value = Math.floor(Date.now() / 1000); }
+function toDate() { var d = new Date(document.getElementById('ts').value * 1000); document.getElementById('result').textContent = d.toLocaleString('uz-UZ'); }
